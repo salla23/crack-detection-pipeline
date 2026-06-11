@@ -1,0 +1,21 @@
+data/
+*.pth
+*.onnx
+*.engine
+checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.env
+*.log
+*.tmp
+# Block files > 1 MB (covered by the data/ exclusion above, but explicit)
+*.mp4
+*.avi
+*.mov
+*.e57
+*.ply
+*.las
