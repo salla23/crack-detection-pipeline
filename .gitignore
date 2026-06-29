@@ -1,4 +1,6 @@
+PROMPTS.md
 data/
+_ref/
 *.pth
 *.onnx
 *.engine

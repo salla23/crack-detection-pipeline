@@ -3,8 +3,9 @@ import os
 
 figs = [
     "figures/crack_pipeline_stages.png",
-    "figures/crack_severity_grid.png",
+    "figures/crack_route_plan.png",
     "figures/crack_pipeline_result.png",
+    "figures/crack_severity_grid.png",
 ]
 for f in figs:
     if not os.path.exists(f):
